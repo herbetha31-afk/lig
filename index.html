@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="LIFE PLANNER" />
+  <meta name="theme-color" content="#090909" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+  <link rel="stylesheet" href="/styles.css" />
+  <title>LIFE PLANNER</title>
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="top-bar">
+      <div class="top-bar-titles">
+        <span id="header-date" class="header-date"></span>
+        <h1 id="header-title" class="header-title">LIFE PLANNER</h1>
+      </div>
+      <div class="top-bar-actions">
+        <button id="btn-stats" class="icon-btn" aria-label="Stats">📊</button>
+        <button id="btn-alarms" class="icon-btn" aria-label="Alarms">⏰</button>
+      </div>
+    </header>
+
+    <main id="main-content" class="main-content"></main>
+
+    <button id="fab-add" class="fab-add" aria-label="Add Task">+</button>
+
+    <nav class="tab-bar" id="tab-bar">
+      <button class="tab-item active" data-tab="dashboard">
+        <span class="tab-icon">♛</span>
+        <span class="tab-label" data-i18n="tab_dashboard"></span>
+      </button>
+      <button class="tab-item" data-tab="calendar">
+        <span class="tab-icon">📅</span>
+        <span class="tab-label" data-i18n="tab_calendar"></span>
+      </button>
+      <button class="tab-item" data-tab="habits">
+        <span class="tab-icon">🔥</span>
+        <span class="tab-label" data-i18n="tab_habits"></span>
+      </button>
+      <button class="tab-item" data-tab="ai">
+        <span class="tab-icon">✨</span>
+        <span class="tab-label" data-i18n="tab_ai"></span>
+      </button>
+      <button class="tab-item" data-tab="settings">
+        <span class="tab-icon">⚙️</span>
+        <span class="tab-label" data-i18n="tab_settings"></span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Modal Container -->
+  <div id="modal-backdrop" class="modal-backdrop hidden">
+    <div id="modal-sheet" class="modal-sheet"></div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
